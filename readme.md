@@ -126,6 +126,7 @@ Chess has grown into a vast ecosystem of servers, software, media, and open-sour
 - [Chessvision.ai](https://chessvision.ai) - Browser extension and API that OCRs chess diagrams from images, PDFs and video frames.
 - [ChessMonitor](https://www.chessmonitor.com) - Personal chess dashboard unifying Chess.com, Lichess and PGN games with opening trees, mistake reports and performance analytics.
 - [ChessBase Reader](https://en.chessbase.com/pages/download) - Free official viewer for ChessBase's CBH, CBV and PGN files.
+- [Chess Stalker](https://chessstalker.com) - Free opponent analysis tool. Discover weaknesses, favorite openings, and psychological patterns from any Lichess, Chess.com or FIDE OTB profile, with 11M+ indexed FIDE games.
 
 ## Training Platforms and Courses
 
